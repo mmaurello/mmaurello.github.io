@@ -2,7 +2,7 @@
   "name": "mmaurello-github-io",
   "type": "module",
   "version": "0.0.1",
-  "packageManager": "pnpm@11.15.1",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22.12.0"
   },
@@ -17,14 +17,14 @@
     "format": "biome format --write ."
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.2",
-    "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3"
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.13",
-    "playwright": "^1.58.2"
+    "@biomejs/biome": "^2.6.11",
+    "playwright": "^1.66.0"
   }
 }
