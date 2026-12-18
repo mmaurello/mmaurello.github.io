@@ -179,7 +179,7 @@ const resumeBase: Omit<Resume, "summary"> = {
         "Early-stage, fast-paced Web3 startup; continued on the same team after Purestake spun out Opslayer (ops and web apps).",
         "Owned the Moonbeam and Tanssi web apps end to end (React, TypeScript, Next.js): staking, governance, bridging, and proxies, with wallet connectivity for MetaMask, Talisman, WalletConnect, and other wallets.",
         "Made the product and UX decisions on those flows so users got coherent paths instead of chain-by-chain one-offs.",
-        "Built Moonbeam's public bridging SDKs, @moonbeam-network/xcm-sdk for Polkadot transfers and @moonbeam-network/mrl for Ethereum routes, abstracting that complexity for consuming teams. Shared chain config and signers across both, with docs, examples, and starter guides so integrators could adopt one route set without the other.",
+        "Built and maintained Moonbeam's public XCM-SDK for Polkadot transfers and expanded it to Ethereum routes, abstracting that complexity for consuming teams. Shared chain config and signers across both, with docs, examples, and starter guides so integrators could adopt one route set without the other.",
         "Co-owned a Node.js data service (AWS serverless, DynamoDB, TanStack Query) that collected on-chain and indexer data and served it to the Moonbeam and Tanssi apps.",
         "Set up GitHub Actions CI/CD and automated tests with Playwright and Vitest.",
         "Migrated web app infrastructure to AWS serverless and operated production services at 99.9% uptime.",
